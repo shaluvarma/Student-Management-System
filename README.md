@@ -1,3 +1,4 @@
+
 # Student Management System
 
 ## 📌 Description
@@ -46,3 +47,7 @@ python main.py
 ## 👩‍💻 Author
 
 Shalu Varma
+=======
+# Student-Management-System
+ Python project—a Student Management System built to practice Python programming and file handling.
+>>>>>>> 923e183d373f46ec9693f2db753abc0136891f62
